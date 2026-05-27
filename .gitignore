@@ -1,5 +1,6 @@
 Debug/
 Release/
+build/
 *.VC.db
 *.VC.opendb
 *.suo
