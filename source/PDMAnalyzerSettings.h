@@ -3,6 +3,7 @@
 
 #include <AnalyzerSettings.h>
 #include <AnalyzerTypes.h>
+#include <memory>
 
 class PDMAnalyzerSettings : public AnalyzerSettings
 {
@@ -21,9 +22,9 @@ public:
 	U32 mBitsPerSample;
 
 protected:
-	std::auto_ptr< AnalyzerSettingInterfaceChannel >	mClockChannelInterface;
-	std::auto_ptr< AnalyzerSettingInterfaceChannel >	mDataChannelInterface;
-	std::auto_ptr< AnalyzerSettingInterfaceInteger >	mBitsPerSampleInterface;
+	std::unique_ptr< AnalyzerSettingInterfaceChannel >	mClockChannelInterface;
+	std::unique_ptr< AnalyzerSettingInterfaceChannel >	mDataChannelInterface;
+	std::unique_ptr< AnalyzerSettingInterfaceInteger >	mBitsPerSampleInterface;
 };
 
 #endif //PDM_ANALYZER_SETTINGS
